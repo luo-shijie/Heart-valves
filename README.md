@@ -1,0 +1,1 @@
+在 8GB 顯存環境下需設定 batch=4 與 cache=False 以確保穩定性
